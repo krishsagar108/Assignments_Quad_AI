@@ -1,0 +1,134 @@
+
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f1f5f9;
+    color: #1e293b;
+}
+
+/* Header */
+header {
+    background: #172554;
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+header h1 {
+    font-size: 36px;
+    margin-bottom: 12px;
+}
+
+header p {
+    color: #cbd5e1;
+    font-size: 17px;
+}
+
+/* Subject Section */
+.subject {
+    max-width: 1150px;
+    margin: 50px auto;
+    padding: 0 25px;
+}
+
+.subject h2 {
+    font-size: 28px;
+    color: #172554;
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    color: #64748b;
+    margin-bottom: 25px;
+}
+
+/* Assignment Grid */
+.assignment-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+/* Assignment Cards */
+.card {
+    background: white;
+    padding: 28px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.07);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+
+.card span {
+    font-size: 30px;
+    font-weight: bold;
+    color: #2563eb;
+}
+
+.card h3 {
+    margin: 15px 0;
+    font-size: 21px;
+}
+
+.card p {
+    color: #64748b;
+    margin-bottom: 22px;
+    line-height: 1.5;
+}
+
+/* Assignment Button */
+.card a {
+    display: inline-block;
+    background: #2563eb;
+    color: white;
+    text-decoration: none;
+    padding: 11px 15px;
+    border-radius: 6px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.card a:hover {
+    background: #172554;
+}
+
+/* Footer */
+footer {
+    background: #172554;
+    color: white;
+    text-align: center;
+    padding: 22px;
+    margin-top: 60px;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+    .assignment-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 26px;
+    }
+
+    .assignment-container {
+        grid-template-columns: 1fr;
+    }
+
+    .subject {
+        margin: 35px auto;
+    }
+}

@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Callback Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="logo">JS<span>Toolkit</span></div>
+
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#concepts">Concepts</a>
+            <a href="#operations">Operations</a>
+            <a href="#about">About</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero" id="home">
+
+        <div class="tag">JAVASCRIPT ASSIGNMENT</div>
+
+        <h1>Callback Functions &<br>
+            <span>Menu-Driven Calculator</span>
+        </h1>
+
+        <p>
+            Understanding JavaScript callbacks through
+            arithmetic operations and array analysis.
+        </p>
+
+        <a href="#concepts" class="hero-btn">Explore Assignment ↓</a>
+
+    </header>
+
+    <!-- Concepts -->
+    <main id="concepts">
+
+        <div class="section-heading">
+            <h2>Core Concepts</h2>
+            <p>Understanding the main concepts used in this program.</p>
+        </div>
+
+        <div class="card-container">
+
+            <div class="card">
+                <div class="number">01</div>
+                <h3>Callback Functions</h3>
+                <p>
+                    A callback is a function passed as an argument
+                    to another function and executed later.
+                </p>
+                <div class="code-box">
+                    <code>calculate(a, b, callback)</code>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="number">02</div>
+                <h3>Higher Order Functions</h3>
+                <p>
+                    Functions that accept other functions
+                    as arguments or return functions.
+                </p>
+                <div class="code-box">
+                    <code>analyzeArray(arr, callback)</code>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="number">03</div>
+                <h3>Arrow Functions</h3>
+                <p>
+                    A shorter syntax for writing functions
+                    in modern JavaScript.
+                </p>
+                <div class="code-box">
+                    <code>const add = (x, y) => x + y;</code>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Arithmetic Operations -->
+        <section id="operations">
+
+            <div class="section-heading">
+                <h2>Arithmetic Operations</h2>
+                <p>Four mathematical operations implemented using callbacks.</p>
+            </div>
+
+            <div class="card-container">
+
+                <div class="operation-card">
+                    <div class="symbol">+</div>
+                    <h3>Addition</h3>
+                    <code>add(x, y)</code>
+                    <p>Adds two numbers.</p>
+                    <div class="result">10 + 5 = 15</div>
+                </div>
+
+                <div class="operation-card">
+                    <div class="symbol">−</div>
+                    <h3>Subtraction</h3>
+                    <code>subtract(x, y)</code>
+                    <p>Subtracts two numbers.</p>
+                    <div class="result">10 - 5 = 5</div>
+                </div>
+
+                <div class="operation-card">
+                    <div class="symbol">×</div>
+                    <h3>Multiplication</h3>
+                    <code>multiply(x, y)</code>
+                    <p>Multiplies two numbers.</p>
+                    <div class="result">10 × 5 = 50</div>
+                </div>
+
+                <div class="operation-card">
+                    <div class="symbol">÷</div>
+                    <h3>Division</h3>
+                    <code>divide(x, y)</code>
+                    <p>Divides two numbers with zero checking.</p>
+                    <div class="result">10 ÷ 5 = 2</div>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Array Analysis -->
+        <section class="analysis-section">
+
+            <div class="section-heading">
+                <h2>Array Analysis</h2>
+                <p>Three different operations performed on arrays.</p>
+            </div>
+
+            <div class="card-container">
+
+                <div class="card">
+                    <div class="number">01</div>
+                    <h3>Find First Even</h3>
+                    <p>
+                        Finds the first even number from an array
+                        using the find() method.
+                    </p>
+                    <div class="code-box">
+                        <code>findFirstEven(arr)</code>
+                    </div>
+                    <div class="result">[5, 12, 8] → 12</div>
+                </div>
+
+                <div class="card">
+                    <div class="number">02</div>
+                    <h3>Find Maximum</h3>
+                    <p>
+                        Finds the largest number in an array
+                        using Math.max().
+                    </p>
+                    <div class="code-box">
+                        <code>findMax(arr)</code>
+                    </div>
+                    <div class="result">[5, 12, 8] → 12</div>
+                </div>
+
+                <div class="card">
+                    <div class="number">03</div>
+                    <h3>Calculate Sum</h3>
+                    <p>
+                        Calculates the sum of all array elements
+                        using the reduce() method.
+                    </p>
+                    <div class="code-box">
+                        <code>calculateSum(arr)</code>
+                    </div>
+                    <div class="result">[5, 12, 8] → 25</div>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Menu Driven Program -->
+        <section class="program-section">
+
+            <div class="program-content">
+                <span class="tag">INTERACTIVE PROGRAM</span>
+
+                <h2>Menu-Driven Calculator</h2>
+
+                <p>
+                    The program allows users to perform arithmetic
+                    calculations and array analysis through
+                    an interactive menu.
+                </p>
+
+                <div class="menu-box">
+                    <h3>=== MENU ===</h3>
+                    <p>1. Arithmetic Calculation</p>
+                    <p>2. Array Analysis</p>
+                    <p>3. Exit</p>
+                </div>
+
+                <button id="runBtn" class="run-btn">
+                    ▶ Run JavaScript Program
+                </button>
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- About -->
+    <section class="about" id="about">
+        <h2>About This Assignment</h2>
+
+        <p>
+            This assignment demonstrates the use of callback
+            functions, higher-order functions, arrow functions,
+            array methods and menu-driven programming in JavaScript.
+        </p>
+
+        <div class="stats">
+            <div>
+                <h3>04</h3>
+                <p>Arithmetic Operations</p>
+            </div>
+
+            <div>
+                <h3>03</h3>
+                <p>Array Operations</p>
+            </div>
+
+            <div>
+                <h3>JS</h3>
+                <p>Programming Language</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <h3>JS Toolkit</h3>
+        <p>JavaScript Callback Functions Assignment</p>
+        <p class="copyright">© 2026 All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
